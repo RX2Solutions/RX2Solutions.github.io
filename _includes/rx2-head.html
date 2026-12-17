@@ -4,7 +4,8 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Figtree:wght@400;500;600;700&family=Michroma&display=swap" rel="stylesheet">
 {% seo %}
-<!-- Icons -->
+{% if page.noindex %}<meta name="robots" content="noindex">
+{% endif %}<!-- Icons -->
 <link rel="icon" href="/assets/icons/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="/assets/icons/favicon-32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="/assets/icons/favicon-16.png">
@@ -12,7 +13,8 @@
 <meta name="theme-color" content="#062B47">
 
 <link rel="stylesheet" href="/assets/rx2.css">
-
+{% if page.extra_css %}<link rel="stylesheet" href="{{ page.extra_css }}">
+{% endif %}
 {% if site.google_analytics_measurement_id and site.google_analytics_measurement_id != "" %}
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id={{ site.google_analytics_measurement_id }}"></script>

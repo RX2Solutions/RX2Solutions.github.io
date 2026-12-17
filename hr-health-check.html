@@ -1,0 +1,170 @@
+---
+layout: rx2-default
+title: "HR Health Check: Is HR Outsourcing Right for You?"
+description: "A free HR health check. Twelve questions about how HR runs at your company today. See whether HR outsourcing fits, and where the gaps are."
+theme: theme-teal
+sitemap: false
+noindex: true
+extra_css: /assets/hr-health-check.css
+---
+  <!-- ============ VIEW 1: INTRO ============ -->
+  <div id="hq-intro">
+    <div class="hero dark img-flow">
+      <div class="wrap hero-split">
+        <div>
+          <div class="eyebrow">HR Health Check</div>
+          <h1>Is HR outsourcing right for your company?</h1>
+          <p class="lede">Twelve questions about how HR runs today. It takes about three minutes, and you'll see your result as soon as you finish.</p>
+          <button class="btn" type="button" data-hq="start">Start the health check</button>
+          <p class="hq-under">No sign-up needed to see your result.</p>
+        </div>
+        <div class="stack">
+          <h4>What you'll get</h4>
+          <ul>
+            <li>A clear answer on fit, including when the answer is no</li>
+            <li>A read on seven HR areas, from compliance to hiring</li>
+            <li>Your top gaps and what closes each one</li>
+            <li>The hours your leaders give to HR each year, from your own numbers</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <section class="hq-steps">
+      <div class="wrap">
+        <div class="eyebrow">How It Works</div>
+        <h2 class="narrow">Three minutes now saves a longer conversation later.</h2>
+        <div class="grid-3" style="margin-top:30px">
+          <div class="card"><div class="num">01</div><h3>Answer twelve questions</h3><p>One at a time, multiple choice. They cover who owns HR today, how you're growing, and how the day-to-day work gets done.</p></div>
+          <div class="card"><div class="num">02</div><h3>See your result</h3><p>You'll get a plain answer on whether HR outsourcing fits a company like yours right now, with no sign-up.</p></div>
+          <div class="card"><div class="num">03</div><h3>Get the breakdown</h3><p>Tell us who you are and you'll see each area scored, your top gaps, and how RX2 would handle them.</p></div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- ============ VIEW 2: QUESTIONS ============ -->
+  <div id="hq-quiz" hidden>
+    <div class="hq-stage">
+      <div class="wrap">
+        <div class="hq-panel">
+          <div class="hq-top">
+            <div class="eyebrow" id="hq-group"></div>
+            <div class="hq-count" id="hq-count"></div>
+          </div>
+          <div class="hq-bar" role="progressbar" aria-label="Progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="hq-progress"><i id="hq-fill"></i></div>
+          <div id="hq-body" aria-live="polite"></div>
+          <div class="hq-nav">
+            <button class="hq-link" type="button" data-hq="back">&larr; Back</button>
+            <span class="hq-kbd" id="hq-kbd">Press a number key to answer</span>
+            <span id="hq-actions"></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ VIEW 3: RESULT ============ -->
+  <div id="hq-result" hidden>
+    <div class="hero hq-result-hero">
+      <div class="wrap">
+        <div class="eyebrow">Your Result</div>
+        <h1 id="hq-r-title" tabindex="-1"></h1>
+        <p class="lede" id="hq-r-body"></p>
+        <div class="hq-meters">
+          <div class="hq-meter">
+            <div class="hq-mlabel">Fit for HR outsourcing</div>
+            <div class="hq-mval" id="hq-fit-word"></div>
+            <div class="hq-mbar"><i id="hq-fit-bar"></i></div>
+            <p>From your size, growth plan, footprint, and who owns HR today.</p>
+          </div>
+          <div class="hq-meter">
+            <div class="hq-mlabel">Strain on HR today</div>
+            <div class="hq-mval" id="hq-strain-word"></div>
+            <div class="hq-mbar"><i id="hq-strain-bar"></i></div>
+            <p>From eight questions about how the day-to-day work gets done.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Gate: shown until contact details are given -->
+    <section id="hq-gate">
+      <div class="wrap hq-gate">
+        <div>
+          <div class="eyebrow">Full Breakdown</div>
+          <h2 class="narrow">See where the gaps are, area by area.</h2>
+          <p class="sub" style="margin-bottom:0">Your answers are already scored. Tell us who you are and the breakdown opens right here.</p>
+          <ul class="hq-locked" id="hq-locked"></ul>
+        </div>
+        <form class="formcard" id="hq-form" novalidate data-endpoint="{{ site.health_check_endpoint | default: '' }}">
+          <div class="row2">
+            <div class="field">
+              <label for="hq-name">Name</label>
+              <input id="hq-name" name="name" type="text" autocomplete="name" placeholder="Dana Whitfield">
+              <p class="hq-err" id="hq-name-err" hidden></p>
+            </div>
+            <div class="field">
+              <label for="hq-email">Work email</label>
+              <input id="hq-email" name="email" type="email" autocomplete="email" placeholder="dana@company.com">
+              <p class="hq-err" id="hq-email-err" hidden></p>
+            </div>
+          </div>
+          <div class="row2">
+            <div class="field">
+              <label for="hq-company">Company</label>
+              <input id="hq-company" name="company" type="text" autocomplete="organization" placeholder="Whitfield Biologics">
+              <p class="hq-err" id="hq-company-err" hidden></p>
+            </div>
+            <div class="field">
+              <label for="hq-phone">Phone <span class="hq-optional">(optional)</span></label>
+              <input id="hq-phone" name="phone" type="tel" autocomplete="tel" placeholder="610.555.0142">
+            </div>
+          </div>
+          <div class="hq-hp" aria-hidden="true">
+            <label for="hq-website">Leave this empty</label>
+            <input id="hq-website" name="company_website" type="text" tabindex="-1" autocomplete="off">
+          </div>
+          <p class="hq-err hq-form-err" id="hq-form-err" role="alert" hidden></p>
+          <button class="btn" type="submit" id="hq-submit">Show my breakdown</button>
+          <p class="formnote">We'll use these details to follow up about your results. Nothing else.</p>
+        </form>
+      </div>
+    </section>
+
+    <!-- Breakdown: shown after the gate -->
+    <div id="hq-breakdown" hidden>
+      <section class="onwhite">
+        <div class="wrap">
+          <div class="eyebrow">Area By Area</div>
+          <h2 class="narrow" id="hq-b-title" tabindex="-1">Where HR stands today.</h2>
+          <p class="sub" style="margin-bottom:0">Each area is scored from your answers. Green is in good shape. Amber and red are where the work is.</p>
+          <div class="hq-rows" id="hq-rows"></div>
+          <div class="hq-hours" id="hq-hours" hidden>
+            <b id="hq-hours-num"></b>
+            <p id="hq-hours-text"></p>
+          </div>
+        </div>
+      </section>
+
+      <section id="hq-gaps-section">
+        <div class="wrap">
+          <div class="eyebrow">Your Top Gaps</div>
+          <h2 class="narrow" id="hq-gaps-title"></h2>
+          <div class="grid-3 hq-gaps" id="hq-gaps"></div>
+        </div>
+      </section>
+
+      <div class="ctaband">
+        <div class="wrap">
+          <h2>Want to talk through your results?</h2>
+          <p>Twenty minutes with an RX2 team member. We'll have your answers in front of us, so you won't repeat yourself.</p>
+          <a class="btn" id="hq-book" href="/contactus.html">Book a 20-minute call</a>
+          <a class="btn ghost" href="/human-resource-outsourcing.html#functions">See what RX2 covers</a>
+          <div class="hq-retake"><button class="hq-link" type="button" data-hq="retake">Retake the health check</button></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+<script src="/assets/js/hr-health-check.js" defer></script>
