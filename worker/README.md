@@ -19,6 +19,42 @@ Target database: "RX2 Website Forms" in Rob's Notion workspace
 | Message       | Text  |
 | Phone         | Phone |
 
+## POST /health-check (HR Health Check)
+
+Receives the JSON the HR Health Check page sends when a visitor unlocks their
+full results, and writes **one new row per submission** (no matching by email:
+a retake is a new row) into "HR Health Check Results"
+(database id 438fc5bb792a812b8891d461a7a5135f, `NOTION_HEALTH_CHECK_DB_ID`
+in `wrangler.jsonc`). Replies with JSON: `{ "ok": true }`, or
+`{ "ok": false, "error": "...", "fields": ["email"] }`.
+
+That database must have the same Notion connection as the other two (open it
+in Notion -> ... -> Connections). Without it every write gets a 404 from
+Notion and the visitor sees the "couldn't save" message.
+
+The rule for this route is that a lead is never lost over formatting:
+
+- Only name, work email and company can cause a rejection (400).
+- Every other value is cleaned and capped. A reworded answer still saves,
+  because Notion adds a dropdown option it has not seen before.
+- If Notion refuses the full row (a renamed column, for example), the Worker
+  writes the contact columns alone and puts the whole submission in the page
+  body. Look for `health_check_full_row_refused` in the Worker logs.
+
+Other behaviour: a filled `company_website` honeypot returns 200 and writes
+nothing; a body over 16 KB returns 413; a browser on any origin other than
+`SITE_ORIGIN` returns 403; `"test": true` ticks the Test checkbox so the row
+stays out of the "New leads" and "By status" views.
+
+Column names live in `HEALTH_CHECK_ANSWERS` and `healthCheckProperties` in
+`src/index.js`. If a column is renamed in Notion, change it there too.
+
+Run the checks (no network, nothing written):
+
+```
+node worker/test/health-check.test.mjs
+```
+
 ## One-time setup (Rob)
 
 1. Create a free Cloudflare account (DNS does NOT move).
@@ -65,5 +101,5 @@ shows the internal-build notice and submits nothing.
 
 - CORS allows only `SITE_ORIGIN` (set in `wrangler.jsonc`).
 - Secrets live in Worker secrets, never in this repo.
-- Subscribe forms are NOT handled here — they go to the newsletter platform
-  once one is chosen (beehiiv / EmailOctopus).
+- `POST /subscribe` (newsletter capture) writes Pending rows into the
+  subscriber database until a sending platform takes over.
