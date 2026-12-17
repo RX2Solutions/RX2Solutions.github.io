@@ -1,0 +1,105 @@
+/* ==========================================================
+   HR Health Check (/hr-health-check.html): styles that are
+   only used on that page. Everything else (colors, type,
+   buttons, cards, hero, footer) comes from rx2.css.
+   ========================================================== */
+[hidden]{display:none!important}
+main [tabindex="-1"]:focus{outline:none}
+#hq-breakdown{scroll-margin-top:84px}
+
+/* ---------- Intro ---------- */
+.hq-under{font-size:14.5px;color:#9FB6C6;margin-top:16px}
+.hq-steps .card .num{font-family:var(--display);font-size:13px;color:var(--accent);letter-spacing:.14em;margin-bottom:12px}
+
+/* ---------- Question stage ---------- */
+.hq-stage{padding:54px 0 80px;min-height:72vh;background:linear-gradient(180deg,var(--accent-soft) 0%,var(--paper) 46%)}
+.hq-panel{max-width:720px;margin:0 auto;background:var(--white);border:1px solid var(--line);border-radius:14px;padding:32px 38px 26px;box-shadow:0 18px 44px rgba(6,43,71,.07)}
+.hq-top{display:flex;justify-content:space-between;align-items:baseline;gap:16px;margin-bottom:10px}
+.hq-top .eyebrow{margin-bottom:0}
+.hq-count{font-size:14px;color:var(--muted);white-space:nowrap}
+.hq-bar{height:6px;background:var(--line);border-radius:3px;overflow:hidden;margin-bottom:30px}
+.hq-bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--brand-green),var(--brand-teal));border-radius:3px;transition:width .35s ease}
+.hq-panel .hq-q{font-size:clamp(23px,3vw,29px);font-weight:700;margin-bottom:6px;outline:none}
+.hq-hint{color:var(--ink-soft);font-size:15.5px}
+.hq-opts{display:grid;gap:10px;margin-top:22px}
+.hq-opt{
+  display:flex;align-items:center;gap:14px;width:100%;text-align:left;font:inherit;font-size:16.5px;line-height:1.4;
+  color:var(--ink);background:var(--paper);border:1.5px solid var(--line);border-radius:10px;padding:14px 16px;
+  cursor:pointer;transition:border-color .12s ease,background .12s ease;
+}
+.hq-opt:hover{border-color:var(--accent-bright);background:var(--accent-soft)}
+.hq-opt .k{flex:none;width:26px;height:26px;border-radius:6px;border:1px solid var(--line);background:#fff;font-size:13px;font-weight:600;color:var(--muted);display:grid;place-items:center}
+.hq-opt[aria-checked="true"]{border-color:var(--accent);background:var(--accent-soft)}
+.hq-opt[aria-checked="true"] .k{background:var(--accent);border-color:var(--accent);color:#fff}
+.hq-nav{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:24px;min-height:44px}
+.hq-link{font:inherit;font-size:15px;background:none;border:none;color:var(--ink-soft);cursor:pointer;padding:8px 2px}
+.hq-link:hover{color:var(--accent);text-decoration:underline}
+.hq-kbd{font-size:13px;color:var(--muted)}
+.hq-slide{animation:hqIn .28s ease both}
+@keyframes hqIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+
+/* ---------- Result ---------- */
+.hq-result-hero h1{max-width:22ch}
+.hq-meters{display:grid;grid-template-columns:1fr 1fr;gap:18px;max-width:760px;margin-top:8px}
+.hq-meter{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:20px 22px}
+.hq-mlabel{font-size:14px;color:var(--ink-soft)}
+.hq-mval{font-family:var(--head);font-size:24px;font-weight:700;margin:2px 0 12px}
+.hq-mbar{height:8px;background:var(--line);border-radius:4px;overflow:hidden}
+.hq-mbar i{display:block;height:100%;background:var(--accent-bright);border-radius:4px}
+.hq-meter p{font-size:14px;color:var(--muted);margin-top:12px;line-height:1.5}
+
+.hq-gate{display:grid;grid-template-columns:1fr 1.1fr;gap:44px;align-items:start}
+.hq-locked{list-style:none;margin-top:22px;border-top:1px solid var(--line)}
+.hq-locked li{display:flex;align-items:center;gap:14px;padding:13px 0;border-bottom:1px solid var(--line);font-size:15.5px;color:var(--ink-soft)}
+.hq-locked li span{flex:none;width:150px}
+.hq-locked li i{flex:1;height:8px;border-radius:4px;background:var(--line)}
+.hq-locked svg{flex:none;width:16px;height:16px;fill:var(--muted)}
+.hq-err{font-size:14px;color:#B3401F;margin-top:6px}
+.hq-form-err{font-size:14.5px;margin:0 0 14px}
+.field input[aria-invalid="true"]{border-color:#D9603B}
+.hq-optional{font-weight:400;color:var(--muted)}
+.hq-hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+
+.hq-rows{margin-top:28px;border-top:1px solid var(--line)}
+.hq-row{display:grid;grid-template-columns:190px 1fr 120px;gap:18px;align-items:center;padding:15px 0;border-bottom:1px solid var(--line)}
+.hq-rname{font-weight:600;font-size:16px}
+.hq-rbar{height:10px;background:var(--line);border-radius:5px;overflow:hidden}
+.hq-rbar i{display:block;height:100%;border-radius:5px}
+.hq-chip{justify-self:end;font-size:13.5px;font-weight:600;padding:5px 11px;border-radius:999px;white-space:nowrap}
+.hq-row.l0 .hq-rbar i{background:#8ECA50}.hq-row.l0 .hq-chip{background:var(--green-tint);color:var(--green-ink)}
+.hq-row.l1 .hq-rbar i{background:#1CB0B5}.hq-row.l1 .hq-chip{background:var(--teal-tint);color:var(--teal-ink)}
+.hq-row.l2 .hq-rbar i{background:#E0A526}.hq-row.l2 .hq-chip{background:#FBF1D9;color:#7A5607}
+.hq-row.l3 .hq-rbar i{background:#D9603B}.hq-row.l3 .hq-chip{background:#FBE9E2;color:#8F3415}
+
+.hq-gaps{margin-top:30px}
+.hq-gap{border-top:4px solid var(--brand-teal)}
+.hq-hours{margin-top:34px;background:var(--ink);color:#fff;border-radius:var(--radius);padding:28px 30px;display:grid;grid-template-columns:auto 1fr;gap:26px;align-items:center}
+.hq-hours b{font-family:var(--display);font-weight:400;font-size:26px;color:var(--brand-green);white-space:nowrap}
+.hq-hours p{color:#C4D5E2;font-size:16px}
+.hq-retake{margin-top:18px}
+.ctaband .hq-link{color:#C4D5E2}
+.ctaband .hq-link:hover{color:#fff}
+.ctaband .btn.ghost{border-color:rgba(255,255,255,.4);color:#fff}
+.ctaband .btn.ghost:hover{border-color:#fff;background:rgba(255,255,255,.08)}
+
+
+@media(max-width:860px){
+  .hq-gate{grid-template-columns:1fr;gap:30px}
+  .hq-row{grid-template-columns:1fr auto;gap:8px 12px}
+  .hq-rbar{grid-column:1/-1;grid-row:2}
+}
+@media(max-width:620px){
+  .hq-stage{padding:26px 0 56px}
+  .hq-panel{padding:24px 20px 18px;border-radius:12px}
+  .hq-opt{font-size:16px;padding:13px 14px}
+  .hq-kbd{display:none}
+  .hq-meters{grid-template-columns:1fr}
+  .hq-hours{grid-template-columns:1fr;gap:10px;padding:24px 22px}
+  .hq-locked li span{width:130px}
+  .ctaband .btn{display:block;width:100%;text-align:center;margin-left:0}
+  .ctaband .btn+.btn{margin-top:10px}
+}
+@media (prefers-reduced-motion:reduce){
+  .hq-slide{animation:none}
+  .hq-bar i{transition:none}
+}
