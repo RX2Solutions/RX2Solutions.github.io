@@ -34,6 +34,10 @@ jobs:
             || { bad "contactus.html is unreachable"; exit 1; }
           articles_page=$(curl -sS --max-time 20 https://rx2solutions.com/articles.html) \
             || { bad "articles.html is unreachable"; exit 1; }
+          check_page=$(curl -sS --max-time 20 https://rx2solutions.com/hr-health-check.html) \
+            || { bad "hr-health-check.html is unreachable"; exit 1; }
+          hro_page=$(curl -sS --max-time 20 https://rx2solutions.com/human-resource-outsourcing.html) \
+            || { bad "human-resource-outsourcing.html is unreachable"; exit 1; }
 
           contact_ep=$(printf '%s' "$contact_page" \
             | grep -o '<form method="POST" action="[^"]*"' | head -1 \
@@ -41,13 +45,18 @@ jobs:
           subscribe_ep=$(printf '%s' "$articles_page" \
             | grep -o "SUBSCRIBE_ENDPOINT = '[^']*'" | head -1 \
             | sed "s/.*= '//; s/'$//")
+          check_ep=$(printf '%s' "$check_page" \
+            | grep -o 'data-endpoint="[^"]*"' | head -1 \
+            | sed 's/.*data-endpoint="//; s/"$//')
 
           [ -n "$contact_ep" ]   || bad "no contact form action found on contactus.html"
           [ -n "$subscribe_ep" ] || bad "no SUBSCRIBE_ENDPOINT found on articles.html"
+          [ -n "$check_ep" ]     || bad "no data-endpoint found on the form in hr-health-check.html"
           [ "$fail" -eq 0 ] || exit 1
 
           echo "contact endpoint:   $contact_ep"
           echo "subscribe endpoint: $subscribe_ep"
+          echo "hr check endpoint:  $check_ep"
           echo
 
           # curl writes 000 when the host does not resolve or refuses the
@@ -102,6 +111,41 @@ jobs:
             ok "newsletter CORS allows https://rx2solutions.com"
           else
             bad "newsletter CORS returned '${acao:-nothing}', expected https://rx2solutions.com"
+          fi
+
+          # --- HR Health Check -------------------------------------------------
+          # The only way in is the strip in the "Who this fits" box on the HR
+          # Outsourcing page. If that link goes missing, nobody finds the check.
+          if printf '%s' "$hro_page" | grep -q 'href="/hr-health-check.html#start"'; then
+            ok "HR Outsourcing page links to the HR Health Check"
+          else
+            bad "HR Outsourcing page no longer links to /hr-health-check.html#start"
+          fi
+
+          c=$(code -X POST "$check_ep" -H 'Content-Type: application/json' \
+                -d '{"name":"health check","email":"health-check@example.com","company":"health check","company_website":"honeypot"}')
+          case "$c" in
+            200) ok "HR Health Check accepts a submission (200)" ;;
+            000) bad "HR Health Check endpoint unreachable: $check_ep" ;;
+            *)   bad "HR Health Check returned $c, expected 200 ($check_ep)" ;;
+          esac
+
+          c=$(code -X POST "$check_ep" -H 'Content-Type: application/json' \
+                -d '{"email":"not-an-email"}')
+          case "$c" in
+            400) ok "HR Health Check validates required fields (400)" ;;
+            000) bad "HR Health Check endpoint unreachable: $check_ep" ;;
+            *)   bad "HR Health Check returned $c for an incomplete submission, expected 400" ;;
+          esac
+
+          # Same reason as the newsletter: the results form is a fetch() from the page.
+          acao=$(curl -sS --max-time 20 -i -X OPTIONS "$check_ep" \
+                   -H 'Origin: https://rx2solutions.com' 2>/dev/null \
+                 | tr -d '\r' | awk -F': ' 'tolower($1)=="access-control-allow-origin"{print $2}' | head -1)
+          if [ "$acao" = "https://rx2solutions.com" ]; then
+            ok "HR Health Check CORS allows https://rx2solutions.com"
+          else
+            bad "HR Health Check CORS returned '${acao:-nothing}', expected https://rx2solutions.com"
           fi
 
           echo

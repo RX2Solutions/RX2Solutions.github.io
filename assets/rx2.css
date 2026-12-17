@@ -931,6 +931,22 @@ section[id],div[id].proof,details[id]{scroll-margin-top:96px}
 .hero.dark .stack li{color:#D8E4ED}
 .hero.dark .stack li::before{background:var(--brand-green)}
 
+/* HR Health Check entry: a strip along the bottom of the "Who this fits" box
+   on the HR Outsourcing page. Opens the check on question 1. */
+.hero.dark .stack.hq-entry{padding:0;overflow:hidden}
+.hq-e-body{padding:30px}
+.hq-e-strip{display:block;padding:18px 30px 20px;border-top:1px solid rgba(255,255,255,.14);background:rgba(28,176,181,.16);text-decoration:none;transition:background .15s ease}
+.hq-e-strip:hover,.hq-e-strip:focus{background:rgba(28,176,181,.28)}
+.hq-e-strip .ask{display:block;font-size:15px;color:#9FB6C6}
+.hq-e-strip .go{display:block;margin-top:2px;font-size:16px;font-weight:600;color:var(--brand-green)}
+.hq-e-strip:hover .go{text-decoration:underline}
+.hq-e-strip:focus-visible{outline-offset:-3px}
+.hq-e-strip .nowrap{white-space:nowrap}
+@media(max-width:520px){
+  .hq-e-body{padding:24px 22px}
+  .hq-e-strip{padding:16px 22px 18px}
+}
+
 /* CTA band picks up the grunge gradient texture sitewide */
 .ctaband{
   background:linear-gradient(90deg,rgba(6,27,44,.88),rgba(6,43,71,.86)),url("/assets/img/texture.jpg") center/cover no-repeat #062B47;
