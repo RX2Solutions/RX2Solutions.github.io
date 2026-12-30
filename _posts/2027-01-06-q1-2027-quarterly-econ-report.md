@@ -1,81 +1,126 @@
 ---
 layout: post
-title: Q1 2027 Quarterly Econ Report
+title: "RX2 Solutions Q1 2027 Hiring & Economic Outlook"
 author: rx2solutions
 tags: publication
-thumbnail: 
+thumbnail: EConOutlook.jpeg
 excerpt_separator: <!--more-->
 ---
 
-Two numbers from this fall tell you most of what you need to know about the first quarter. On September 16 the Federal Reserve raised its target rate to a range of 3.75 to 4 percent, and not one member of the committee voted against it. On October 2 the Bureau of Labor Statistics reported that employers added 29,000 jobs in September. The cost of money went up in a market that is barely adding people. Any 2027 plan that assumed cheaper capital and a looser labor market now has to run in the opposite conditions.
+*Growth is strong, hiring is flat, and borrowing costs are still climbing. Here is our read on the first quarter of 2027 and what to do about it.*
+
+The U.S. economy grew at a 4.3 percent annual rate over the summer, its fastest pace in three years. By November, employers had stopped adding jobs. In December the Federal Reserve raised interest rates for the second time in three months, and its own projections point to at least two more increases in 2027.
 
 <!--more-->
 
-This is our quarterly economic report for the first quarter of 2027. Each quarter we pull the latest government and industry data, test it against what we see in searches and staffing work across life sciences, manufacturing, service industries, and defense, and lay out what it means for the next ninety days. The figures below are current as of early October.
+Those three facts do not usually show up together. Companies are producing more, paying more to borrow, and holding headcount steady. That is the market leaders are walking into this January, and it favors the ones who know which roles they need and when they need them.
 
-The story has moved since October. Our fourth quarter report described a rotation: factory hiring had turned positive after nearly three years of contraction, service company headcount had turned negative, second quarter growth had come in at 1.5 percent, and three Fed officials had voted to raise rates in July. Since then the rotation has settled and the rate call has hardened. Manufacturing hiring held its gains for a third month. Service employment crawled back above the line. Growth was revised up to 2.2 percent. And the July dissenters won the argument: the full committee raised rates in September and now projects no cut through the end of 2027.
+This is our outlook for the first quarter of 2027. Each quarter we pull the latest government and industry data, compare it with our search and staffing work across life sciences, manufacturing, services and defense, and lay out what it means for the next ninety days. Figures are current as of December 29, 2026.
 
-That last point changes the quarter. Q1 is not a quarter to wait for relief. It is a quarter to execute the plan the board approved, in the environment that exists rather than the one the plan assumed.
+Our October report described a job market changing direction, with factories adding people while service firms cut back. That split is still here. The backdrop is what moved. Growth nearly doubled from the spring, inflation picked up, and the Fed now projects more rate increases in 2027.
 
-## The macro picture: firmer growth, stubborn prices, a Fed that moved
+## The big picture: fast growth, stubborn prices, higher rates
 
-Start with growth, which came in stronger than first reported. The Bureau of Economic Analysis revised second quarter real GDP up to 2.2 percent annualized in its third estimate, from 1.5 percent in the second, citing higher investment, consumer spending, and government outlays. First quarter growth was revised to 2.5 percent. The Fed's September projections put full year growth at 2.3 percent for 2026 and 2.4 percent for 2027. Steady, not hot.
+The Bureau of Economic Analysis put third quarter growth at 4.3 percent, up from 2.2 percent in the second. Investment, consumer spending and government spending all helped. That pace may not last. The Atlanta Fed's tracking model had fourth quarter growth at just 0.8 percent as of December 23, with trade pulling the number down.
 
-Prices are the problem. The PCE price index rose 3.4 percent over the twelve months ending in August, with core at 3.0 percent. August CPI also came in at 3.4 percent, with core at 2.4 percent, while energy ran 16.3 percent above a year earlier and gasoline 27.4 percent higher. The headline is being driven by fuel, and the Fed decided not to wait for fuel to come back down.
+Prices are still rising too fast for the Fed's comfort. Consumer prices were up 3.7 percent over the year ending in November. Energy cost 13.9 percent more than a year earlier, and gasoline 22.2 percent more. The Fed's preferred gauge, the PCE price index, rose 3.8 percent. Its core version, which leaves out food and energy, rose 3.4 percent. The goal is 2.
 
-That is the interest rate story. On September 16 the Federal Open Market Committee raised its target range by a quarter point to 3.75 to 4 percent on a 12 to 0 vote, calling economic activity solid and inflation elevated. In July three members had dissented in favor of a hike; in September no one dissented against one. The median committee member now expects the funds rate to end both 2026 and 2027 at 4.1 percent, up from June medians of 3.8 and 3.6. The path moved up half a point for next year, and it no longer contains a cut.
+So the Fed acted. On December 9 it lifted its target range to 4 to 4.25 percent on a 12 to 0 vote. The middle projection among Fed officials now has the rate at 4.6 percent by the end of 2027, up from the 4.1 percent they expected in September. Of the 18 officials who submitted a forecast, 17 see at least two more quarter-point increases in 2027. In late December, traders put the odds of a hike at the January meeting above 80 percent.
 
-Now the labor data. The August Job Openings and Labor Turnover Survey showed 7.1 million openings at a 4.3 percent rate, up from 6.9 million a year earlier. Hires were 5.2 million, quits 3.1 million at a 1.9 percent rate, and layoffs 1.6 million. BLS called every one of those readings unchanged or little changed. The freeze is still in place.
+The job numbers are harder to read. Payrolls slipped by 6,000 in November, which the Bureau of Labor Statistics calls essentially unchanged. September's gain was revised down to 3,000. Over the prior year, employers had averaged 67,000 new jobs a month. Even so, unemployment stood at 4.0 percent in November, down from 4.5 percent a year earlier.
 
-Payrolls tell the same story with weaker numbers. Employers added 29,000 jobs in September against an average of 45,000 a month over the prior year, and July and August were revised down by a combined 60,000, with July now showing a loss. Unemployment held at 4.2 percent, participation at 61.8 percent, and average hourly earnings rose 3.0 percent over the year, below inflation. The long-term unemployed, those out of work 27 weeks or more, stayed at 1.9 million and 27.1 percent of everyone without a job.
+Job openings point the other way. Employers had 7.7 million open roles at the end of October, 569,000 more than a year before. Hiring did not follow. The hires rate held at 3.4 percent, and the quits rate was little changed at 2.1 percent. Companies are posting more jobs without filling them any faster.
 
-Separations stayed quiet. Challenger, Gray & Christmas counted 43,281 announced cuts in September, down 18 percent from August and 20 percent from a year earlier, with the year to date total of 573,195 running 39 percent below 2025. Artificial intelligence slipped to fifth among stated reasons for the month but remains the leading reason for the year at 120,136. On the other side of the ledger, announced hiring plans for September were 90,787, the lowest September total since 2011.
-
-The activity surveys show the rotation settling rather than reversing. The ISM Manufacturing PMI came in at 54.5 in September, a ninth straight month of expansion, with the employment index at 52.7, up 1.5 points and in growth for a third month. The prices index jumped 6.8 points to 77.9. The ISM Services PMI registered 54.9, a 27th consecutive month of growth, with business activity cooling to 56.5 from 61.7. Its employment index rose 2.3 points to 50.1, back in expansion for the first time in three months.
-
-Read together: factories are still adding people and paying more for inputs. Service firms stopped shedding people, barely. Both are passing costs along, which in our reading is a large part of why the Fed moved.
+Layoffs jumped late in the year. Challenger, Gray & Christmas counted 75,321 announced cuts in November, the most for that month since 2022, and employers cited artificial intelligence for 28 percent of them. The full picture is calmer. Announced cuts through November ran 41 percent below the same stretch of 2025.
 
 ## Four industries, four different first quarters
 
-**Life sciences.** The cutting has nearly stopped. BioSpace counted 27 biopharma companies and 2,568 employees affected by layoffs in the third quarter, the lowest quarterly figures since it began tracking in 2024 and a 90 percent drop in affected employees from a year earlier. Demand is moving the other way. Job postings on the site rose 17 percent from January to August, and the eight-month count was up 105 percent from a year earlier in Pennsylvania and 49 percent in New Jersey while California fell 14 percent. Reshoring appears to be behind much of it. Lilly broke ground in September on a 6.5 billion dollar API site in Houston expected to create more than 600 jobs, and a BioPlan Associates study cited by BioSpace found 36 percent of respondents cannot hire process development staff. The free agent pool that defined 2025 is thinning at the same time the plants that need it are being built.
+**Life sciences.** Hiring is recovering, carefully. Average job postings on BioSpace rose 34 percent from January to November. Third quarter layoffs touched 2,568 biopharma employees, the fewest in any quarter since the site began tracking in 2024. Cuts have not disappeared. Challenger counted 18,233 announced pharmaceutical job cuts through November, 29 percent fewer than a year earlier. Meanwhile, new plants are moving from press release to dirt. Lilly broke ground in November on a $3.5 billion site in Pennsylvania's Lehigh Valley that is expected to bring 850 permanent jobs and about 2,000 in construction. Finding the people will be the hard part. In a BioPlan Associates study cited by BioSpace, 36 percent of respondents said they could not hire process development staff, and 27 percent were short on process engineers.
 
-**Manufacturing.** The hiring turn held. The ISM employment index has expanded for three straight months after a contraction that ran nearly three years, and BLS counted manufacturing payrolls up 9,000 in September and 72,000 above the December 2025 low. JOLTS put manufacturing openings at 522,000 in August, up from 416,000 a year earlier. Two cautions. A prices index of 77.9 means input costs are climbing fast enough to undo hiring plans, and the structural gap we described in our August 19 piece has not moved. The difference this quarter is that a higher cost of capital now sits on top of both.
+**Manufacturing.** This is the strongest hiring story of the four. The Institute for Supply Management's factory index came in at 55.4 in November, its 11th straight month of growth. Its employment index climbed to 54.2, the fifth month in a row above the line that separates growth from decline. BLS data agrees: factories added 13,000 jobs in November and 117,000 since hitting a low in December 2025. Openings reached 543,000 in October, up from 426,000 a year before. Closer to home, the Philadelphia Fed surveys manufacturers in eastern Pennsylvania, southern New Jersey and Delaware. In December, 42 percent expected to add workers over the next six months. About 65 percent said a shortage of labor was already limiting production, at least slightly.
 
-**Service industries.** Headcount stopped falling but did not start climbing. An employment index of 50.1 is a coin flip, and business activity cooled sharply from August. Openings remain deep in the knowledge end: 1.19 million in professional and business services and 1.36 million in health care and social assistance. Health care added 17,000 jobs in September, slower than its 33,000 monthly average, and professional and business services were flat. Challenger's September hiring plans, the weakest for that month since 2011, suggest employers are not staffing up ahead of the holidays. In our search work, demand for operations leaders, finance people, and client-facing professionals did not soften. The layer underneath them is still thin.
+**Services.** Service firms are busy and staying lean. New orders hit 61.9 in ISM's November survey, the highest reading since late 2021. The employment index went the opposite direction and fell to 48.9, back into decline. Some respondents said they are using AI to handle extra work as longtime employees retire. Openings are still plentiful, with 1.44 million in professional and business services and 1.53 million in health care and social assistance. Expect those firms to take their time filling them.
 
-**Defense.** The House passed its FY2027 National Defense Authorization Act on July 22 by a vote of 216 to 212, authorizing about 1.15 trillion dollars. The Senate bill, at about 1.14 trillion, has not reached the floor since a procedural vote failed 50 to 46 on July 14, and the Congressional Research Service's September 1 update listed no further Senate action. The government is running on a continuing resolution at fiscal 2026 levels through December 11, and CSIS does not expect full-year spending bills before December. The workforce constraint is unchanged: NDIA's Vital Signs 2026 found 51 percent of government respondents named recruiting and retaining talent among the most pressing issues, and 41 percent of industry respondents cited trouble expanding the technical workforce as a barrier to surging production. Contractors are planning against a topline both chambers broadly agree on and a calendar neither has delivered.
+**Defense.** The money is stuck. On December 20 the annual defense policy bill fell four votes short in the Senate, 56 to 42, days after the House version failed too. The Associated Press reported that the vote ended, for now, a 65-year run of passing the bill every year. The bill would have authorized roughly $1.15 trillion. Most federal agencies, the Pentagon included, are running on temporary funding through March 19. Under that kind of stopgap, the Pentagon generally cannot start new programs or speed up production without a specific exception. Contractors announced 2,880 job cuts in November, the most in a month since October 2024. The need for talent has not gone away. In a 2026 industry survey, 41 percent of private sector respondents said trouble adding technical workers would hold back a production surge.
 
-## The first ninety days: executing the 2027 plan at 4 percent
+## Our forecast for Q1 2027
 
-The board approved the 2027 plan in a world that has since changed in three ways. Capital costs more. Raises buy less. And the hiring market is neither loose nor tight. It is frozen.
+The numbers above come from the sources listed at the end. The calls below are our own judgment, based on that data.
 
-Take pay first. WTW's survey of 1,650 U.S. organizations projects 3.4 percent salary increase budgets for 2027, below the 3.5 percent delivered in 2026. Mercer's July survey of just over a thousand employers puts the merit budget at 3.2 percent and total increases at 3.5 percent, and the Conference Board found 58 percent of CEOs planning raises of 3 to 3.9 percent. Set those against August inflation of 3.4 percent: the standard raise roughly matches the headline and trails the energy costs employees see every week. WTW found 36 percent hiring at higher salary ranges, 34 percent increasing retention bonuses or spot awards, and 32 percent raising starting ranges.
+| What to watch | Where it stands | What we expect in Q1 |
+|---|---|---|
+| Fed interest rate | 4 to 4.25 percent | At least one more increase by the March 17 decision |
+| Economic growth | 4.3 percent in Q3 | A clear slowdown, to around 2 percent |
+| Monthly job gains | 67,000 on average over the year before November | Below that average, with at least one flat or negative month |
+| Unemployment | 4.0 percent | Steady, between 4.0 and 4.3 percent |
+| Manufacturing hiring | Five straight months of growth | Keeps growing, slowed by a shortage of skilled people |
+| Life sciences hiring | Postings up 34 percent since January 2026 | Selective growth, with contract roles moving first |
+| Service hiring | Back in decline | Flat headcount and longer searches |
+| Defense hiring | Temporary funding through March 19 | Funded programs recruit, new programs wait |
 
-Now the rate. With the Fed projecting 4.1 percent through the end of 2027, any hire that was justified by a cheaper second half needs a new justification. Capital projects that pencil at 4 percent get built, and the people attached to them get hired. The ones that needed 3.5 percent get deferred, along with their headcount. That sorting should happen on purpose in the first ninety days, not by attrition.
+Our starting point is the Philadelphia Fed's survey of 32 professional forecasters. They expect the economy to grow 2.1 percent in the first quarter, with about 65,000 new jobs a month and unemployment at 4.2 percent. That survey came out in mid-November, before the weak jobs report, so we lean lower on hiring.
 
-Then the calendar. Our January 13 piece will walk through turning each approved head into a search-open date, with the lead times that make a July start require a January requisition. Our January 27 piece will lay out the five numbers the hiring function should report by March 31. In our experience a market where hires, quits, and openings are all flat rewards the employer that opens the search first.
+Employers themselves are sending mixed signals. ManpowerGroup asked more than 6,000 U.S. employers about first quarter plans, and those expecting to add staff outnumbered those expecting to cut by 40 percentage points. The Conference Board's survey of large-company CEOs tells a more cautious story. Its confidence measure fell to 46 in the fourth quarter from 52, and 33 percent planned to grow their workforce while 31 percent planned to shrink it. We think both are right. Plenty of managers want to hire, and approvals are moving slowly at the top.
 
-CEO sentiment supports measured action, not expansion. The Conference Board's confidence measure rose to 52 in the third quarter from 47, with 34 percent of CEOs expecting to add headcount and 61 percent holding capital spending flat.
+Four dates could change our view. The December jobs report arrives January 8. The Fed decides on rates January 27 and again on March 17, when it will also update its projections. Temporary federal funding runs out March 19. A solid jobs report and a Fed that holds in January would make us more upbeat. Two weak jobs reports and another rate hike would make us more careful.
+
+## Pay is falling behind prices again
+
+The typical 2027 raise budget trails inflation. Mercer's December data shows a median merit raise of 3 percent and a total budget of 3.5 percent. WTW's survey projects 3.4 percent. Consumer prices are up 3.7 percent.
+
+Employees can feel the gap. After inflation, average hourly pay fell 0.7 percent over the year ending in November. The pressure is building in our region, too. The Philadelphia Fed's November report said firms expect wage and benefit costs to rise over the next year at rates last seen in 2023.
+
+People have not started leaving in large numbers. They are thinking about it. Robert Half found that 38 percent of U.S. professionals plan to look for a new job in the first half of 2027. In Philadelphia the figure was 52 percent, the highest of any city in the survey's list. More than half of those planning a move blamed a lack of career growth, ahead of pay.
+
+That last point is useful. A company that cannot match inflation for everyone can still give its best people a clear next step.
 
 ## What sophisticated operators do differently
 
-**They plan at 4 percent and stop waiting for 3.** The June projections had a cut in 2027. The September projections do not. Operators who built two versions of the plan are running the higher rate version and treating any cut as upside.
+**They test the plan at a higher rate.** A project that works at 4 percent may not work at 4.6. Strong operators run both versions now, then decide which hires go ahead either way and which ones wait.
 
-**They split the pay budget before January payroll runs.** A 3.4 percent pool spread evenly matches inflation and holds no one. The same money aimed at the roles with the longest time to fill does. A third of employers are already doing this through targeted ranges and retention awards, per WTW.
+**They start the hardest searches first.** Process engineers, controls engineers, quality leaders and plant managers are hard to find even in a flat market, and new plants are all after the same people. Our January 13 article will walk through turning approved headcount into search dates.
 
-**They hire into the rotation, not the average.** Manufacturing openings are up 106,000 from a year ago while total openings are up 160,000. Life sciences postings are up 17 percent, with Pennsylvania doubling. Service headcount is flat. Companies with work in more than one of those markets are redeploying before they post.
+**They aim the raise budget.** Spreading 3.5 percent evenly leaves everyone slightly behind. Holding back part of the pool for the hardest people to replace gives it a purpose.
 
-**They treat the defense calendar as a hiring signal, not a funding signal.** Both chambers have written a topline near 1.15 trillion dollars. Neither has delivered it. Cleared engineering and program leadership searches take months. Starting after the appropriation clears means recruiting against the whole industry at once.
+**They use contract talent on purpose.** Recruiters told BioSpace they expect contract, consulting and fractional roles to stay popular in 2027. A contractor can keep a validation project moving while a permanent role waits for approval. It works best when someone decides up front how the assignment ends.
+
+**They keep defense candidates warm.** When funding clears, contractors will be calling the same cleared engineers all at once. The conversations that count happen before March 19.
 
 ## What this means for boards and CEOs
 
-First, ask whether the 2027 plan still works at the rate the Fed is projecting, not the rate the plan assumed. The board should see the version that runs at 4.1 percent through December 2027 before the quarter ends.
+Three questions belong on the first agenda of the year.
 
-Second, ask for the pay plan, not the pay budget. A 3.4 percent number is a defensible answer in a 3.4 percent inflation year. The question is who gets more than that, who gets less, and whether the people on the first list are the ones a competitor would call. That decision belongs in January, before the compensation cycle locks it in.
+First, does the 2027 plan still work if the Fed's rate reaches 4.6 percent? Ask to see that version before the quarter ends, along with the list of hires that would change.
 
-Third, ask for the search-open dates. The hiring calendar, the subject of our January 13 piece, turns approved headcount into dates. In a market where BLS describes hires, quits, and openings as unchanged, the employer that opens the search in January is the one with the person in the building by summer.
+Second, which ten open roles would slow the business most if they were still empty on June 30? Ask when each search began and who owns it.
 
-The economy heading into this quarter is growing at a moderate pace, paying more for energy, borrowing at a higher rate, and reassigning work between industries more slowly than in the fall. None of that argues for a freeze, and none of it supports a broad expansion. It argues for running the plan the board approved, at the rate the Fed set, with the pay budget aimed where it changes an outcome. The companies that do that will not be waiting on a cut the committee has stopped forecasting.
+Third, who are the people we cannot afford to lose, and what have we told them about their future here? With more than a third of professionals planning to look around, that conversation should happen in January.
+
+The first quarter will probably bring slower growth, higher rates and a hiring market that looks quiet from the outside. Underneath, factories and life sciences companies are competing for the same skilled people, and that contest will not wait for the Fed. Pick the roles that matter most, put a date on each one, and start.
+
+## References and data sources
+
+1. **U.S. Bureau of Economic Analysis.** *GDP (Third Estimate), 3rd Quarter 2026* and *Personal Income and Outlays, November 2026.* December 23, 2026. Growth of 4.3 percent in the third quarter and 2.2 percent in the second, PCE inflation of 3.8 percent and core PCE of 3.4 percent. [GDP](https://www.bea.gov/sites/default/files/2026-12/gdp3q26-3rd.pdf) and [PCE](https://bea.gov/news/2026/personal-income-and-outlays-november-2026)
+2. **Federal Reserve Bank of Atlanta.** *GDPNow.* December 23, 2026. Fourth quarter growth estimate of 0.8 percent. [atlantafed.org](https://www.atlantafed.org/en/research-and-data/data/gdpnow/current-and-past-gdpnow-commentaries)
+3. **U.S. Bureau of Labor Statistics.** *Consumer Price Index* and *Real Earnings, November 2026.* December 10, 2026. Inflation of 3.7 percent, energy and gasoline prices, and the 0.7 percent drop in real hourly pay. [CPI](https://www.bls.gov/news.release/cpi.nr0.htm) and [Real Earnings](https://www.bls.gov/news.release/realer.nr0.htm)
+4. **Federal Reserve Board.** *FOMC Statement* and *Summary of Economic Projections.* December 9, 2026. Target range of 4 to 4.25 percent, the 12 to 0 vote, and the 4.6 percent projection for the end of 2027. [Statement](https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm) and [Projections](https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm)
+5. **Newsweek.** Hugh Cameron. *Economists raise 2027 inflation, interest rate fears ahead of New Year.* December 28, 2026. Market odds of a January rate increase, from CME FedWatch. [aol.com](https://aol.com/articles/economists-raise-2027-inflation-interest-112527000.html)
+6. **U.S. Bureau of Labor Statistics.** *The Employment Situation, November 2026.* December 4, 2026. Payrolls, revisions, unemployment and manufacturing jobs. [bls.gov](https://www.bls.gov/news.release/empsit.nr0.htm)
+7. **U.S. Bureau of Labor Statistics.** *Job Openings and Labor Turnover, October 2026.* December 1, 2026. Openings, hires and quits, with industry detail from Table 1. [Summary](https://www.bls.gov/news.release/jolts.nr0.htm) and [Table 1](https://www.bls.gov/news.release/jolts.t01.htm)
+8. **Challenger, Gray & Christmas.** *Job Cut Announcement Report, November 2026.* December 3, 2026. Total, AI-related, pharmaceutical, and aerospace and defense job cuts. [challengergray.com](https://www.challengergray.com/wp-content/uploads/2026/12/Challenger-Report-November-2026.pdf)
+9. **BioSpace.** *6 biopharma job market predictions for 2027* (December 10, 2026), *Q3 layoffs down YOY* (October 8, 2026) and *Pharmas face off for manufacturing talent* (September 23, 2026). Posting growth, contract role outlook, layoff counts and BioPlan Associates findings. [Predictions](https://www.biospace.com/job-trends/6-biopharma-job-market-predictions-for-2027), [Layoffs](https://www.biospace.com/job-trends/q3-layoffs-down-yoy-with-90-fewer-biopharma-employees-affected) and [Manufacturing talent](https://www.biospace.com/job-trends/pharmas-face-off-for-manufacturing-talent-amidst-reshoring-efforts)
+10. **Eli Lilly and Company.** *Lilly breaks ground in Pennsylvania's Lehigh Valley on a $3.5 billion site.* November 12, 2026. Investment and job figures. [investor.lilly.com](https://investor.lilly.com/node/55301)
+11. **Institute for Supply Management.** *Manufacturing PMI Report* and *Services PMI Report, November 2026.* December 1 and 3, 2026. Activity, new orders and employment indexes. [Manufacturing](https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/pmi/november/) and [Services](https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/services/november/)
+12. **Federal Reserve Bank of Philadelphia.** *Manufacturing Business Outlook Survey, December 2026* (December 17, 2026) and *Survey of Professional Forecasters, Fourth Quarter 2026* (November 16, 2026). Regional hiring plans, labor constraints and first quarter forecasts. [Manufacturing survey](https://www.philadelphiafed.org/surveys-and-data/regional-economic-analysis/mbos-2026-12) and [Forecasters](https://www.philadelphiafed.org/surveys-and-data/real-time-data-research/spf-q4-2026)
+13. **Federal Reserve System.** *Beige Book, Philadelphia District.* November 25, 2026. Wage and benefit expectations. [minneapolisfed.org](https://www.minneapolisfed.org/beige-book-reports/2026/2026-11-ph)
+14. **Associated Press.** Lisa Mascaro. *Defense bill fails to advance despite a 6-decade streak of passage in Congress.* December 20, 2026. Senate vote and status of the defense bill. [ksat.com](https://www.ksat.com/news/politics/2026/12/20/defense-bill-fails-to-advance-despite-a-6-decade-streak-of-passage-in-congress/)
+15. **Roll Call.** *Trump signs funding extension, averts government shutdown.* December 12, 2026. Temporary funding through March 19. [rollcall.com](https://www.rollcall.com/2026/12/11/funding-extension-clears-senate-avoiding-risk-of-shutdown)
+16. **Center for Strategic and International Studies.** Seamus P. Daniels. *Tracking FY 2027 Defense Appropriations, Reconciliation, and the Supplemental Request.* August 18, 2026. Size of the defense bill and limits on new programs under temporary funding. [csis.org](https://www.csis.org/analysis/tracking-fy-2027-defense-appropriations-reconciliation-and-supplemental-request)
+17. **National Training and Simulation Association.** Jennifer Stewart. *Vital Signs 2026.* March 30, 2026. Technical worker shortages in the defense industry. [ntsa.org](https://www.ntsa.org/news-and-archives/2026/3/30/vital-signs-2026-supercharging-the-us-defense-industrial-base)
+18. **ManpowerGroup.** *U.S. Employment Outlook Survey, Q1 2027.* December 8, 2026. Net hiring outlook of 40 percent. [manpowergroupusa.com](https://www.manpowergroupusa.com/meos)
+19. **The Conference Board.** *CEO Confidence, Q4 2026.* October 15, 2026. Confidence measure and workforce plans. [conference-board.org](https://www.conference-board.org/topics/ceo-confidence/)
+20. **HR Dive.** *Less than a third of employers say they're prioritizing pay changes* (Ginger Christ, December 2026) and *Companies aim for more 'strategic' pay increases* (Danielle McLean, July 24, 2026). Mercer and WTW raise budgets for 2027. [Mercer](https://finance.yahoo.com/economy/policy/articles/less-third-employers-prioritizing-pay-195500655.html) and [WTW](https://www.hrdive.com/news/companies-aim-more-strategic-pay-increases-wtw-report/826125/)
+21. **Robert Half.** *Nearly 4 in 10 Professionals Plan to Look for a New Job in the First Half of 2027.* December 16, 2026. National and Philadelphia job search plans. [press.roberthalf.com](https://press.roberthalf.com/2026-12-16-Robert-Half-Survey-Nearly-4-in-10-Professionals-Plan-to-Look-for-a-New-Job-in-the-First-Half-of-2027)
 
 ---
 
