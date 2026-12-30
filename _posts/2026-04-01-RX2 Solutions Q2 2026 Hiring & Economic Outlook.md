@@ -43,7 +43,7 @@ For employers, this quarter is less about rushing to hire and more about hiring 
 
 ### National Economic Landscape
 
-Resilient demand with a slower growth gear: The latest complete GDP read shows growth decelerated sharply in Q4 2025, with real GDP up 0.7% (annual rate). That same release shows Q3 2025 growth was 4.4%, underscoring how quickly momentum can change quarter-to-quarter. Still, consumer spending and investment were contributors to Q4 growth, which supports a positive baseline rather than a demand collapse.
+Resilient demand with a slower growth gear: The latest complete GDP read shows growth decelerated sharply in Q4 2025, with real GDP up 0.7% (annual rate). Q3 2025 growth, as since revised by BEA, was 3.9%, underscoring how quickly momentum can change quarter-to-quarter. Still, consumer spending and investment were contributors to Q4 growth, which supports a positive baseline rather than a demand collapse.
 
 Into early 2026, near-term tracking estimates imply modest expansion. The Atlanta Fed’s GDPNow, updated April 7, estimates 2026:Q1 real GDP growth at 1.3% (SAAR). It is important to interpret this as a running estimate, not an official forecast.
 
